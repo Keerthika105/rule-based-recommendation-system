@@ -38,7 +38,7 @@ data/            sample_logs.txt
 ## Getting started
 
 ```bash
-git clone https://github.com/<your-username>/rule-based-recommendation-system.git
+git clone https://github.com/Keerthika105/rule-based-recommendation-system.git
 cd rule-based-recommendation-system
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
